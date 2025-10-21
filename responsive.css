@@ -457,18 +457,17 @@ margin-top:4px ;
       padding: 2px  3px 3px 2px;
 }
 .search-image-container img{
-max-width:12px ;
-height: auto;
-padding: 2px;
-margin-top:6px ; 
+    max-width:12px ;
+    height: auto;
+    padding: 2px;
+    margin-top:6px ; 
 }
 .search-container-text{
     margin-right: 3px;
     margin-top: 0;
 }
 .search-item{
-    font-size: 6px;
-    
+    font-size: 6px;   
 }
 .search-item2{
     font-size: 5px; 
@@ -481,7 +480,6 @@ margin-top:6px ;
 }
 
 @media (max-width:320px){
-
  .main-header{
     top: 5px;
     left: 8px;
@@ -551,8 +549,6 @@ margin-top:6px ;
     margin-top: 20px;
     font-size: 8px;
 }
-
-
 .header-container{
     padding-bottom: 5px;
     padding-top: 5px;
@@ -579,7 +575,7 @@ margin-top:6px ;
 }
 .search-message{
     font-size: 6px;
-      padding: 2px  3px 3px 2px;
+    padding: 2px  3px 3px 2px;
 }
 .search-image-container img{
 max-width:12px ;
@@ -593,7 +589,6 @@ margin-top:6px ;
 }
 .search-item{
     font-size: 5px;
-    
 }
 .search-item2{
     font-size: 4px; 
