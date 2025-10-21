@@ -1,0 +1,327 @@
+body{
+margin: 0;
+
+}
+.main-header{
+    top: 8px;
+    bottom: 0;
+    left: 12px;
+    position: fixed;
+    width: 200px;
+    background-color:rgb(243, 240, 240);
+    border-radius: 10px;
+   
+}
+.header-container{
+    background-color:rgb(243, 240, 240);
+    padding-bottom: 10px;
+    padding-top: 10px;
+    margin-left: 220px;
+    margin-top: 8px;
+    display: flex;
+    flex-shrink: inherit;
+    flex: 1;
+    border-radius: 10px;
+    justify-content: space-between;
+}
+.left-section{
+   flex-wrap: wrap;
+   margin-left: 20px; 
+   background-color: white;
+   max-width: 250px;
+   display: flex;
+   padding-top: 0px;
+   padding-bottom: 0px;
+   border-radius: 30px;
+   font-size: 12px;
+   align-items: center;
+   flex: 1;
+}
+.left-section i{
+    padding-left: 7px;
+    padding-right: 7px;
+}
+.search-text{
+  flex: 1;
+}
+.icon-search{
+    background-color: rgb(239, 236, 236);
+    margin-right: 10px;
+   padding: 2px 2px 2px 2px;
+    font-size: 14px;
+}
+.right-section{
+    flex-wrap: wrap;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.search-message{
+    background-color: white;
+    border-radius: 50px;
+    border:none;
+    padding: 5px  7px 5px 7px;
+    font-size: 14px;
+    font-weight: bolder;
+}
+.search-image-container img{
+border-radius: 50px;
+background-color:rgb(46, 46, 118);
+max-width:25px ;
+height: auto;
+align-items: center;
+padding: 5px;
+ 
+}
+.search-container-text{
+    margin-right: 40px;
+    margin-top: 0;
+}
+.search-item{
+    font-weight: bolder;
+    font-size: 14px;
+    margin-top: 0;
+}
+.search-item2{
+    font-weight: lighter;
+    font-size: 13px;
+    margin-top: 0;
+}
+
+.dashboard-container{
+    background-color:rgb(243, 240, 240);
+    padding-bottom: 10px;
+    padding-top: 10px;
+    margin-left: 220px;
+    margin-top: 8px;
+    border-radius: 10px;
+    height: 100vh;
+}
+.dashboard-items{
+   display: flex;
+    flex-shrink: inherit;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+}
+.dashboard-info{
+margin-left: 25px;
+}
+.dashboard-h2{
+margin-top: 0;
+margin-bottom: 8px;
+font-size: 22px;
+font-family: Roboto;
+
+}
+.dashboard-p{
+    margin-top: 0;
+    margin-bottom: 0;
+    font-weight: lighter;
+    font-size: 14px;
+     color: rgb(174, 167, 167); 
+}
+.dashboard-btn{
+    flex-wrap: wrap;
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    margin-right: 20px;
+}
+.btns{
+ justify-content: center;
+  width: 160px;
+  background-color:white;
+  color: black;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;  
+}
+.btn{
+  width: 160px;
+  background-color:rgb(37, 37, 100);
+  color: white;
+  gap: 10px;
+  border: none;
+  border-radius: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;    
+}
+.boxes-container{
+    flex-wrap: wrap;
+    margin-top: 14px;
+    display: flex;
+    flex: 1;
+    margin-left: 20px;
+    gap: 10px;
+}
+.dashboard-boxess{
+    margin-left: 0px;
+    border-radius: 14px;
+    width: 240px;
+    height: 160px;
+    background-color: white;
+  
+}
+.boxes-items{
+    display: grid;
+    grid-template-columns: 1fr 50px; 
+    align-items: center;
+    margin-left: 10px;
+}
+.boxes-items h4{
+    margin-bottom: 12px;
+    font-size: 14px;
+    font-family: Verdana;
+    color: black;
+}
+.icon-boxess{
+     background-color: white;
+    color: black;
+    padding: 2px;
+    font-size: 24px;
+    border-radius: 50%;
+    margin-right: 14px;
+    margin-top: 10px;
+}
+.boxess-h1{
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 15px;
+    font-size: 35px;
+    font-family: roboto;
+    font-weight: bolder;
+    color: black;
+}
+.boxes-icon-container{
+    display: grid;
+    grid-template-columns: 20px 1fr;
+    align-items: center;
+    margin-left: 10px;
+    color:rgb(86, 86, 181);
+}
+
+
+.dashboard-boxes{
+    margin-left: 0px;
+    border-radius: 14px;
+    width: 240px;
+    height: 160px;
+   background-color:rgb(37, 37, 100);
+}
+.boxes-item{
+    display: grid;
+    grid-template-columns: 1fr 50px;
+    align-items: center;
+    margin-left: 10px;
+
+}
+.boxes-item h4{
+
+margin-bottom: 12px;
+font-size: 14px;
+font-family: Verdana;
+color: white;
+}
+.icon-boxes{
+     background-color: white;
+    color: black;
+    padding: 3px;
+    font-size: 24px;
+    border-radius: 50%;
+    border: none;
+    margin-right: 14px;
+    margin-top: 10px;
+}
+.boxes-h1{
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 15px;
+    font-size: 35px;
+    font-family: roboto;
+    font-weight: bolder;
+    text-shadow:  4px 4px 8px
+    rgb(86, 86, 181);
+    color: white;
+}
+.boxess-icon-container{
+    display: grid;
+    grid-template-columns: 20px 1fr;
+    align-items: center;
+    margin-left: 10px;
+    color: rgb(174, 167, 167); 
+}
+
+.dashboard-sidebar{
+    display: grid;
+    grid-template-columns:40px 1fr; 
+       column-gap: 5px;  
+       margin-top: 20px;
+}
+
+.header-sidebar{
+    margin-left: 14px;
+    margin-top:10px;  
+     width: 25px;  
+}
+
+.logo-text h4{
+    font-size: 20px;
+    margin-top: 10px;
+}
+.side-bar-text{
+    margin-left: 15px;
+    margin-top: 15px;
+    font-size: 12px;
+}
+.sidebar-icon{
+   display: grid;
+   grid-template-columns:40px 50px; 
+   column-gap: 5px;
+   
+}
+.sidebar-icon-container{
+   margin-left: 15px;
+   width: 22px;
+}
+.sidebar-text-container{
+    font-size: 18px;
+    font-weight: bolder;
+    margin-bottom: 15px;
+}
+.sidebar-header-container{
+   display: grid;
+   grid-template-columns:45px 100px 30px;
+   color: rgb(174, 167, 167); 
+   font-weight: 400;
+   margin-bottom: 15px;
+}
+.icon-container{
+    margin-left: 18px; 
+    margin-bottom: 0px;
+    font-size: 17px; 
+}
+.icon-info{ 
+    background-color: rgb(24, 24, 82);
+    color: white;
+    align-items: center;
+    padding: 0;
+    font-weight: bolder;
+    font-size: 10px;
+    border-radius: 5px;
+    padding-left: 6px;
+    padding-top: 2px;  
+}
+
+.sidebar-text2{
+    margin-left: 25px;
+    margin-top: 50px;
+    font-size: 12px;
+}
